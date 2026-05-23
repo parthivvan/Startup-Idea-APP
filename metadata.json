@@ -1,0 +1,6 @@
+{
+  "name": "Startup Idea Analyzer",
+  "description": "Evaluate and refine business models based on market trends and competitor data using AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

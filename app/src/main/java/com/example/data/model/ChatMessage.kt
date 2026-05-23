@@ -1,0 +1,13 @@
+package com.example.data.model
+
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "chat_messages")
+data class ChatMessage(
+    @PrimaryKey(autoGenerate = true) val id: Int = 0,
+    val ideaId: Int,
+    val sender: String, // "user" or "ai"
+    val message: String,
+    val timestamp: Long = System.currentTimeMillis()
+)
